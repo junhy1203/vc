@@ -11,7 +11,16 @@
 <body>
   <h1>중앙고등학교 바이브코딩 시작!</h1>
   <p>내 이름: [심준혁]</p>
-  <button onclick="document.getElementById('resolve').hidden = false">오늘의 각오</button>
+  <button id="resolve-button">오늘의 각오</button>
   <p id="resolve" hidden>오늘도 1.141592% 성장!</p>
+  <p id="count">누른 횟수: 0회</p>
+  <script>
+    let count = 0;
+    document.getElementById('resolve-button').addEventListener('click', () => {
+      count++;
+      document.getElementById('resolve').hidden = false;
+      document.getElementById('count').textContent = `누른 횟수: ${count}회`;
+    });
+  </script>
 </body>
 </html>
