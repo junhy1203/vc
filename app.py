@@ -101,7 +101,7 @@ if prompt:
         base_url=OPENROUTER_BASE_URL,
         default_headers={
             "HTTP-Referer": "https://streamlit.io",
-            "X-Title": "학생 상담 챗봇",
+            "X-Title": "Student Counseling Chatbot",
         },
         timeout=90,
         max_retries=1,
